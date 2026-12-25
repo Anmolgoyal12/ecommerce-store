@@ -1,6 +1,7 @@
 # NEXUS: AI-Powered E-commerce Framework
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+[![CI](https://github.com/Anmolgoyal12/ecommerce-store/actions/workflows/ci.yml/badge.svg)](https://github.com/Anmolgoyal12/ecommerce-store/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![React](https://img.shields.io/badge/React-19.0-blue.svg)](https://reactjs.org/)
 [![Vite](https://img.shields.io/badge/Vite-5.4-purple.svg)](https://vitejs.dev/)
 
@@ -30,5 +31,11 @@ npm install
 npm run dev
 ```
 
+## 🌐 Live Demo
+[https://ecommerce-store-tau-red.vercel.app](https://ecommerce-store-tau-red.vercel.app)
+
 ## 🤝 Contributing
-We welcome contributions from the open-source community! Whether it's adding new AI integrations, optimizing the backend, or enhancing the UI, please submit a pull request.
+We welcome contributions from the open-source community! Whether it's adding new AI integrations, optimizing the backend, or enhancing the UI, please read [CONTRIBUTING.md](CONTRIBUTING.md) and submit a pull request.
+
+## 📄 License
+Distributed under the [MIT License](LICENSE).
